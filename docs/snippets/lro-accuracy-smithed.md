@@ -1,4 +1,4 @@
-??? note "LRO Positional Accuracy and Smithed Kernel Availability"
+??? info "LRO Positional Accuracy and Smithed Kernel Availability"
 
     In 2018, the LRO's Miniature Inertial Measurement Unit (MIMU) 
     was turned off.  Therefore, post-2018 LRO images have 

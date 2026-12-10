@@ -17,6 +17,7 @@ Update `code.json` by adding a new entry with the new version number and the dat
 Depending on the software, the version must be updated in one or more of:
 
 - `setup.py`
+- `pyproject.toml`
 - `CMakeLists.txt`
 - `recipe/meta.yaml`
 

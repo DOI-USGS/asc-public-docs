@@ -25,7 +25,7 @@ This guide provides step-by-step instructions for creating an ALE driver for an 
     - Uninstall any preexisting versions of ALE and link in the development version:
         ```sh
         pip uninstall ale #run 2 or 3x to ensure that all ALE versions are removed
-        python setup.py develop
+        python -m pip install -e
         ```
 
 ## Data Setup and Initialization
@@ -94,7 +94,7 @@ ALE drivers largely follow the same structure, but individual methods differ amo
     $ make
     $ make install
     $ cd ..
-    $ python setup.py develop
+    $ python -m pip install -e
 
     # Rebuild ISIS to point to dev build
     $ cd ../ISIS3/build
